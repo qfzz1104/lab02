@@ -4,4 +4,4 @@
  double multiply(double x, double y);
  #endif
  int subtract(int x, int y);
- 
+ double divide(double x, double y);   

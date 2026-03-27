@@ -11,4 +11,7 @@ int subtract(int x, int y) {
 int subtract(int x, int y) {
  return x - y;
 }
-
+double divide(double x, double y) {
+    if (y == 0) return 0;
+    return x / y; 
+}
